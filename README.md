@@ -1,10 +1,10 @@
-# Hi there! 👋 I'm Nazwa Wijaya
+# Hi there!  I'm Nazwa Wijaya
 
-🎓 Undergraduate Informatics Student at Universitas Potensi Utama
+ Undergraduate Informatics Student at Universitas Potensi Utama
 
 I'm passionate about software development, backend engineering, data analytics, and artificial intelligence. I enjoy learning new technologies and building projects that solve real-world problems.
 
-## 🚀 About Me
+##  About Me
 
 - 🎓 Undergraduate Informatics Student
 - 💻 Interested in Backend Development, Data Analytics, and AI
@@ -39,10 +39,10 @@ I'm passionate about software development, backend engineering, data analytics, 
 
 ## 📫 Connect with Me
 
-- GitHub: https://github.com/username-kamu
-- LinkedIn: *(add your LinkedIn profile)*
-- Email: *(add your email)*
+- GitHub: https://github.com/Nazwa-Wijaya
+- LinkedIn: www.linkedin.com/in/nazwa-wijaya-5292632b1
+- Email: nazwawijaya89@gmail.com
 
 ---
 
-> "Keep learning. Keep building. Keep growing. 🚀"
+> "Keep learning. Keep building. Keep growing."
