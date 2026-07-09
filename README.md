@@ -12,6 +12,9 @@ I'm passionate about software development, backend engineering, data analytics, 
 - 📚 Always improving my programming and problem-solving skills
 - 🤝 Open to internship and collaboration opportunities
 
+  ## 🌐 Socials:
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/nazz0867_43207) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/n.wijaya02) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/nazwa-wijaya-5292632b1) 
+
 ## 🛠️ Tech Stack
 
 ### Languages
@@ -32,10 +35,9 @@ I'm passionate about software development, backend engineering, data analytics, 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 ## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=username-kamu&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=username-kamu&layout=compact&theme=tokyonight)
+![](https://github-readme-stats.shion.dev/api?username=Nazwa-Wijaya&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Nazwa-Wijaya&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Nazwa-Wijaya&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ## 📫 Connect with Me
 
